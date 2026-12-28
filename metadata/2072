@@ -1,0 +1,47 @@
+{
+  "name": "Genki Chan #2072",
+  "description": "Genki Chan • 3,333 street portraits",
+  "attributes": [
+    {
+      "trait_type": "Hair",
+      "value": "Wave"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Grin"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Wire"
+    },
+    {
+      "trait_type": "Jewelry",
+      "value": "Orbit"
+    },
+    {
+      "trait_type": "Mark",
+      "value": "Cross"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Racer"
+    },
+    {
+      "trait_type": "Palette",
+      "value": "Sorbet"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Honey"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Street"
+    },
+    {
+      "trait_type": "Apparition",
+      "value": "None"
+    }
+  ],
+  "image": "https://raw.githubusercontent.com/endadei21-ux/genki-chan/main/images/2072.png"
+}

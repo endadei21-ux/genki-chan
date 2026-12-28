@@ -1,0 +1,47 @@
+{
+  "name": "Genki Chan #2947",
+  "description": "Genki Chan • 3,333 street portraits",
+  "attributes": [
+    {
+      "trait_type": "Hair",
+      "value": "Ronin"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Wire"
+    },
+    {
+      "trait_type": "Jewelry",
+      "value": "Nova"
+    },
+    {
+      "trait_type": "Mark",
+      "value": "Cross"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Turtleneck"
+    },
+    {
+      "trait_type": "Palette",
+      "value": "Candy"
+    },
+    {
+      "trait_type": "Skin",
+      "value": "Ash"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Haunted"
+    },
+    {
+      "trait_type": "Apparition",
+      "value": "Venom"
+    }
+  ],
+  "image": "https://raw.githubusercontent.com/endadei21-ux/genki-chan/main/images/2947.png"
+}
